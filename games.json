@@ -4,8 +4,19 @@
     "name": "2048",
     "version": "1.0",
     "license": "MIT",
+    "category": "ألغاز",
     "description": "لعبة ألغاز الأرقام الشهيرة",
     "iconUrl": "https://github.com/GOT-Group/got-gaming-games/releases/download/V1/2048.png",
     "url": "https://github.com/GOT-Group/got-gaming-games/releases/download/V1/2048.zip"
+  },
+  {
+    "id": "flappy",
+    "name": "Flappy Bird",
+    "version": "1.0",
+    "license": "MIT",
+    "category": "أركيد",
+    "description": "لعبة الطائر الشهيرة باللمس",
+    "iconUrl": "https://github.com/GOT-Group/got-gaming-games/releases/download/V2/flappy.png",
+    "url": "https://github.com/GOT-Group/got-gaming-games/releases/download/V2/flappy.zip"
   }
 ]
